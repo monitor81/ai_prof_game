@@ -1,0 +1,66 @@
+{
+  "images": {
+    "intro": {
+      "src": "/media/images/hero.webp",
+      "alt": "Соня и робот Пиксель в мастерской школьного фестиваля."
+    },
+    "mission-01": {
+      "src": "/media/images/mission-01-registration.webp",
+      "alt": "Участники у стойки регистрации на школьный фестиваль."
+    },
+    "mission-02": {
+      "src": "/media/images/mission-02-forecast.webp",
+      "alt": "График прогноза посещаемости рядом со стопкой стульев."
+    },
+    "mission-03": {
+      "src": "/media/images/mission-03-schedule.webp",
+      "alt": "Школьный стенд с объявлениями и круг для плавания."
+    },
+    "mission-04": {
+      "src": "/media/images/mission-04-scanner.webp",
+      "alt": "Камера на стойке и два круглых синих предмета."
+    },
+    "mission-05": {
+      "src": "/media/images/mission-05-opening.webp",
+      "alt": "Посетители входят в зал школьного фестиваля."
+    },
+    "ending": {
+      "src": "/media/images/ending.webp",
+      "alt": "Команда празднует открытие фестиваля."
+    },
+    "sonya": {
+      "src": "/media/images/avatar-sonya.webp",
+      "alt": "Соня"
+    },
+    "pixel": {
+      "src": "/media/images/avatar-pixel.webp",
+      "alt": "Пиксель"
+    },
+    "player": {
+      "src": "/media/images/avatar-player.webp",
+      "alt": "Стажёр"
+    },
+    "favicon": {
+      "src": "/media/images/favicon.png",
+      "alt": ""
+    }
+  },
+  "sounds": {
+    "bot-message": {
+      "src": "/media/audio/bot-message.mp3",
+      "trigger": "Появляется новая реплика Пикселя."
+    },
+    "puzzle-correct": {
+      "src": "/media/audio/puzzle-correct.mp3",
+      "trigger": "Игрок правильно решает мини-головоломку."
+    },
+    "puzzle-retry": {
+      "src": "/media/audio/puzzle-retry.mp3",
+      "trigger": "Игрок видит подсказку и может повторить попытку."
+    },
+    "game-completed": {
+      "src": "/media/audio/game-completed.mp3",
+      "trigger": "Появляется финальная рекомендация."
+    }
+  }
+}
